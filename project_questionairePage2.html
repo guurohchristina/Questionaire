@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vehicle Inspection Checklist</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: start;
+      padding-top: 40px;
+      margin: 0;
+    }
+
+    .inspection-form {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      max-width: 400px;
+      width: 100%;
+    }
+
+    h2 {
+      text-align: center;
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .note {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .critical {
+      color: red;
+      font-weight: bold;
+    }
+
+    .item {
+      margin-bottom: 20px;
+    }
+
+    .item label {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .options label {
+      display: inline-block;
+      margin-right: 20px;
+      font-weight: normal;
+    }
+
+    .button {
+       width: 80px;
+  padding: 12px;
+  background-color: rgba(7, 20, 54, 255);
+  color: white;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+  right: -350px;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .logo{
+margin: -30px -40px 20px -40px; 
+  background-color: rgba(7, 20, 54, 255);
+
+  padding: 20px 0;
+  height: 80px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-direction: row;
+}
+
+#imglogo {
+ width: 100px;
+  height: 100%
+}
+  </style>
+</head>
+<body>
+
+  <div class="inspection-form">
+    <div class="logo">
+    <img src="logo2a.png" alt="Company Logo" id="imglogo"><h2>Light Vehicle Checklist</h2>
+  </div>
+  
+    <p class="note">
+      <strong>NB:</strong> Do <u>not</u> operate vehicle if one of the following items <strong>fails</strong> <span class="critical">*</span> (Critical controls).
+    </p>
+
+    <form action="/submit" method="post">
+
+      <div class="item">
+        <label>Lights, panel lights & horn <span class="critical">*</span></label>
+        <div class="options">
+          <label><input type="radio" name="lights" value="Pass" required> Pass</label>
+          <label><input type="radio" name="lights" value="Fail"> Fail</label>
+          <label><input type="radio" name="lights" value="NA"> N/A</label>
+        </div>
+      </div>
+
+      <div class="item">
+        <label>Foot and handle brake (Service & parking) <span class="critical">*</span></label>
+        <div class="options">
+          <label><input type="radio" name="brakes" value="Pass" required> Pass</label>
+          <label><input type="radio" name="brakes" value="Fail"> Fail</label>
+          <label><input type="radio" name="brakes" value="NA"> N/A</label>
+        </div>
+      </div>
+
+      <div class="item">
+        <label>Windscreen, mirrors and wiper condition (rear/front)</label>
+        <div class="options">
+          <label><input type="radio" name="wipers" value="Pass" required> Pass</label>
+          <label><input type="radio" name="wipers" value="Fail"> Fail</label>
+          <label><input type="radio" name="wipers" value="NA"> N/A</label>
+        </div>
+      </div>
+
+      <div class="item">
+        <label>Tires condition (spare inclusive), wheel nut tension</label>
+        <div class="options">
+          <label><input type="radio" name="tires" value="Pass" required> Pass</label>
+          <label><input type="radio" name="tires" value="Fail"> Fail</label>
+          <label><input type="radio" name="tires" value="NA"> N/A</label>
+        </div>
+      </div>
+
+      <div class="item">
+        <label>Seats and seatbelt</label>
+        <div class="options">
+          <label><input type="radio" name="seatbelt" value="Pass" required> Pass</label>
+          <label><input type="radio" name="seatbelt" value="Fail"> Fail</label>
+          <label><input type="radio" name="seatbelt" value="NA"> N/A</label>
+        </div>
+      </div>
+
+      <div class="item">
+        <label>Steering system <span class="critical">*</span></label>
+        <div class="options">
+          <label><input type="radio" name="steering" value="Pass" required> Pass</label>
+          <label><input type="radio" name="steering" value="Fail"> Fail</label>
+          <label><input type="radio" name="steering" value="NA"> N/A</label>
+        </div>
+      </div>
+
+       <a href="" class="button">Next</a>
+    </form>
+  </div>
+
+</body>
+</html>
